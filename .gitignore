@@ -39,7 +39,7 @@
 # *.app
 
 # Build directories
-# [Bb]uild/
+[Bb]uild/
 # [Bb]uild-*/
 # cmake-build-*/
 
